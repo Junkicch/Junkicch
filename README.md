@@ -1,33 +1,53 @@
-# [Junkicch]
-   👋 Opa, bom?
-## Sobre Mim
-- 🎓 Estudante de Ciência da Computação
-- 💼 No momento estagiando em Data Quality pela Stringhini Varejo Inteligente.
-- 🚀 Almejando ser um Game Dev, mesmo com poucas entradas sobre jogos no git.
-- Sempre aberto a novas oportunidades!
-- Idiomas: Português(Nativo), Inglês(Avançado), Francês(Basico)
-  
-## 🔧 Tecnologias
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/-React-blue?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-green?style=flat-square&logo=node.js)
-![C/C++](https://img.shields.io/badge/-C++-green?logo=cplusplus)
-![MySQL](https://img.shields.io/badge/-MySQL-white?logo=mysql)
+# 👋 Opa, bom? Eu sou o Junkicch!
+
+## 💻 Sobre Mim
+
+- 🎓 Graduação concluída em Ciência da Computação (2023–2026).
+- 💡 Interesse em desenvolvimento de software, infraestrutura de TI e qualidade de dados.
+- 🖥️ Experiência com desenvolvimento Full Stack, utilizando React, Node.js e bancos de dados relacionais.
+- 🐧 Usuário de Linux, com interesse em administração de sistemas, segurança e automação.
+- 🔬 Desenvolvendo pesquisas sobre otimização de memória e desempenho em softwares de modelagem 3D, utilizando Data-Oriented Design.
+- 🚀 Sempre buscando aprender novas tecnologias e desenvolver projetos que resolvam problemas reais.
+
+**Idiomas:** Português (Nativo), Inglês (Avançado) e Francês (Básico).
+
+## 🛠️ Tecnologias e Ferramentas
+
+**Linguagens**
+- JavaScript
+- C / C++
+- SQL
+
+**Desenvolvimento**
+- React
+- Vite
+- Node.js
+- Express
+
+**Banco de Dados**
+- PostgreSQL
+- MySQL
+
+**Ferramentas e Ambiente**
+- Git / GitHub
+- Docker
+- Linux
+- Vercel
+
+## 🚀 Projetos
+
+### AMIGO
+Aplicação web desenvolvida com React, Node.js, Express e PostgreSQL, voltada ao gerenciamento e acompanhamento de campanhas e seus indicadores.
+
+### Otimização de Memória para Softwares de Modelagem 3D
+Pesquisa acadêmica sobre o impacto de diferentes organizações de dados (AoS e SoA) no consumo de memória e desempenho de operações sobre malhas tridimensionais.
 
 ## 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/-Junkicch-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/joão-caio-de-oliveira-064126213/)
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-caio-de-oliveira-lins/)
 [![Email](https://img.shields.io/badge/-Email-red?style=flat-square&logo=gmail&logoColor=white)](mailto:joaoc.oliveiral22@gmail.com)
-<!--
-**Junkicch/Junkicch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github&logoColor=white)](https://github.com/Junkicch)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Sempre aberto a aprender, colaborar e encarar novos desafios!*
