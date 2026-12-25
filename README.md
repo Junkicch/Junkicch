@@ -37,7 +37,7 @@
 ## 🚀 Projetos
 
 ### AMIGO
-Aplicação web desenvolvida com React, Node.js, Express e PostgreSQL, voltada ao gerenciamento e acompanhamento de campanhas e seus indicadores.
+O AMIGO é um evento de premiação onde usuários indicam seus favoritos em diversas categorias (filmes, séries, álbuns, podcasts, etc.) e os vencedores são definidos por votação. Aplicação web desenvolvida com React, Node.js, Express e PostgreSQL.
 
 ### Otimização de Memória para Softwares de Modelagem 3D
 Pesquisa acadêmica sobre o impacto de diferentes organizações de dados (AoS e SoA) no consumo de memória e desempenho de operações sobre malhas tridimensionais.
